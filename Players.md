@@ -10,8 +10,8 @@ Please list the following information:
 
 ### Pepijn de Vos
 
-* Email: pepijndevos@gmail.com
-* Game: Red, Blue, Gold
+* See [my profile](https://github.com/pepijndevos) for contact.
+* Games: Red, Blue, Gold
 * Pokedex: https://gist.github.com/pepijndevos/a68fd758c08c353759aa
 * Average level: 50-60
 
