@@ -27,7 +27,7 @@ The pinout of the cable might not be exactly equal to the one pictured. This wou
 
 You should **not** solder things to a battery, but hey, I only have so many hands to hold everything together and take a picture.
 
-To find out which wire goes, where, use [this handy reference](http://www.hardwarebook.info/Game_Boy_Link).
+To find out which wire goes where, use [this handy reference](http://www.hardwarebook.info/Game_Boy_Link).
 
 ```
  ___________
@@ -42,3 +42,7 @@ To find out which wire goes, where, use [this handy reference](http://www.hardwa
 5. SC (Serial Clock)
 6. GND (Ground)
 7. GND or DNC
+
+Done!
+
+![continuity testing](http://wishfulcoding.nl/poke/IMG_20150327_182633.jpg)
