@@ -9,7 +9,7 @@ The 330Ohm resistor goes between P1 and P2, and the LED goed in the spot next to
 
 ![Resistors and LED](http://wishfulcoding.nl/poke/IMG_20150327_175732.jpg)
 
-The header pins go in P1 and P2, facing down.
+The header pins go in P1 and P2, facing down. It's best to plug them in the female headers on the Teensy while soldering, so they stay straight.
 
 The Link cable requires a little more work. You need to expose the coper wires using scissors.
 First remove 2cm of the outer shield, and then remove 2mm of each individual wire's coating.
